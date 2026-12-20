@@ -6,7 +6,11 @@
 
 ## 安装
 
-1. 使用 Minecraft Java 1.20.1，安装 [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) 和 [TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/10115732)。本次测试组合为 Forge 47.4.32、TaCZ 1.2.0-hotfix2。
+**[完整前置与下载表（含间接依赖、客户端专用项和内置库）](https://github.com/ht1580/htl-tacz-car/blob/main/README.md#前置与下载)**
+
+Core 本身需要 Minecraft Java 1.20.1、Forge 和 TaCZ，不依赖 Mesh Loader。安装武器包时，客户端才需要额外的模型加载器。
+
+1. 使用 Minecraft Java 1.20.1，安装 [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) 和 [TaCZ](https://modrinth.com/mod/timeless-and-classics-zero/version/AZ6eoM0j)。本次测试组合为 Forge 47.4.32、TaCZ 1.2.0-hotfix2。
 2. 下载 `arsenalcore-0.1.0.jar`，**不用解压**，直接放到所选实例的 `mods/`。多人游戏客户端和服务端都需要。已有同一份 Core 则保留一份，勿重复安装。
 3. 使用武器包时另装 [Apex Legends Arsenal 及它的枪包](https://github.com/ht1580/htl-tacz-car#readme)，客户端还需 [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/0.3.0) 显示网格模型。
 
