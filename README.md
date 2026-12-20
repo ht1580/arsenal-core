@@ -2,11 +2,39 @@
 
 [Apex Legends Arsenal](https://github.com/ht1580/htl-tacz-car) 的必装前置。提供物品装卸、皮肤与即用配件槽、粒子、动态材质和分层音效支持。**只装 Core 不会增加枪械。**
 
-**[下载 Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)**　·　[发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.0)　·　[下载武器本体](https://github.com/ht1580/htl-tacz-car/releases/latest)
+## NeoForge 1.21.1
+
+**[下载 Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) · [发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1) · [安装武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.1-arsenal-acoustics-neo121)**
+
+Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 只需下表前三行环境，**不依赖 Acoustics 和 Mesh Loader**。安装武器本体时，客户端必须补齐这两个组件。
+
+| 下载（点击组件名） | 安装位置 | 依赖与用途 |
+|---|---|---|
+| [64 位 Java 21](https://adoptium.net/temurin/releases/?version=21) · [Minecraft Java 1.21.1](https://www.minecraft.net/en-us/download) | 双端运行环境 | 启动器已有对应 Java 无需另装 |
+| [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
+| [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
+| [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
+| [Arsenal Acoustics 0.1.0](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Arsenal-Acoustics-0.1.0-mc1.21.1-neoforge.jar) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
+| **[Apex Legends Arsenal 0.1.1 ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Apex-Legends-Arsenal-0.1.1-NeoForge-1.21.1.zip)** | 双端解压到实例根目录 | 需要 TaCZ、Core；客户端还需 Acoustics 和 Mesh Loader |
+| [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
+| TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
+
+**SHA-256**
+
+```text
+dec2e4f2f5f9c1a42a42b4cf2ec8af33887975e261a6f345a0c03328df948cdf  arsenalcore-0.1.1-mc1.21.1-neoforge.jar
+```
+
+---
+
+## Forge 1.20.1
+
+**[下载 Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)**　·　[发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.0)　·　[下载武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-nemesis-rui)
 
 ## 安装
 
-**[完整前置与下载表（含间接依赖、客户端专用项和内置库）](https://github.com/ht1580/htl-tacz-car/blob/main/README.md#前置与下载)**
+**[完整前置与下载表（含间接依赖、客户端专用项和内置库）](https://github.com/ht1580/htl-tacz-car/blob/main/README.md#forge-1201)**
 
 Core 本身需要 Minecraft Java 1.20.1、Forge 和 TaCZ，不依赖 Mesh Loader。安装武器包时，客户端才需要额外的模型加载器。
 
