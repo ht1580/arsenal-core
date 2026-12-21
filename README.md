@@ -4,9 +4,9 @@
 
 ## NeoForge 1.21.1
 
-**[下载 Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) · [发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1) · [安装武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1)**
+**[下载 Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) · [发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1) · [安装武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full)**
 
-Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 只需下表前三行环境，**不依赖 Acoustics 和 Mesh Loader**。**Full r1 已包含此版 Core、武器 0.1.2、所有模组前置、四个 HT 客户端工具及 Axle 适配版。** 使用一体包无需重复安装。以下链接供核对依赖或单独使用 Core。
+Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 只需下表前三行环境，**不依赖 Acoustics 和 Mesh Loader**。**0.1.3 完整包已包含此版 Core、武器 0.1.3、所有模组前置、四个 HT 客户端工具及 Axle 适配版。** 使用一体包无需重复安装。以下链接供核对依赖或单独使用 Core。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -14,14 +14,14 @@ Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 
 | [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
-| [Arsenal Acoustics 0.1.0](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Arsenal-Acoustics-0.1.0-mc1.21.1-neoforge.jar) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [Arsenal Acoustics 0.1.1（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.3-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.3-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.2 · Full r1](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.2-arsenal-neo121-full-r1/Apex-Legends-Arsenal-0.1.2-NeoForge-1.21.1-Full-r1.zip)** | 解压到实例根目录 | 11 个 JAR + 733 份枪包文件；含本表所有模组，不含游戏或加载器 |
-| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
-| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
-| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
-| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
-| [Axle 1.2.0-alpha.29-htl.4](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121-full-r1) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
+| **[Apex Legends Arsenal 0.1.3 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.3-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.3-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 912 份枪包文件；含本表所有模组，不含游戏或加载器 |
+| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
+| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
+| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
+| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
+| [Axle 1.2.0-alpha.29-htl.4](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.3-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
