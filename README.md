@@ -4,9 +4,9 @@
 
 ## NeoForge 1.21.1
 
-**[下载 Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) · [发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1) · [安装武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.1-arsenal-acoustics-neo121)**
+**[下载 Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) · [发布说明](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1) · [安装武器本体](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121)**
 
-Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 只需下表前三行环境，**不依赖 Acoustics 和 Mesh Loader**。安装武器本体时，客户端必须补齐这两个组件。
+Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 只需下表前三行环境，**不依赖 Acoustics 和 Mesh Loader**。**武器包 0.1.2 已包含此版 Core 及客户端前置。** 使用一体包无需重复安装。以下链接供核对依赖或单独使用 Core。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -16,7 +16,7 @@ Core 在客户端和服务端的 `mods/` 各放一份，不解压。运行 Core 
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
 | [Arsenal Acoustics 0.1.0](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Arsenal-Acoustics-0.1.0-mc1.21.1-neoforge.jar) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.1 ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Apex-Legends-Arsenal-0.1.1-NeoForge-1.21.1.zip)** | 双端解压到实例根目录 | 需要 TaCZ、Core；客户端还需 Acoustics 和 Mesh Loader |
+| **[Apex Legends Arsenal 0.1.2 一体包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.2-arsenal-neo121/Apex-Legends-Arsenal-0.1.2-NeoForge-1.21.1-All-in-One.zip)** | 解压到实例根目录 | 主模组 + 733 份枪包文件；含表内全部模组，不含游戏或加载器 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
